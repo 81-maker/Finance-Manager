@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Flow Finance</h1>
+    </header>
+
+    <main>
+
+        <!-- Summary Section -->
+        <section class="summary-grid">
+            <div class="summary-card">
+                <h3>Current Balance</h3>
+                <p id="balance">$0.00</p>
+            </div>
+
+            <div class="summary-card income-card">
+                <h3>Total Income</h3>
+                <p id="total-income">$0.00</p>
+            </div>
+
+            <div class="summary-card expense-card">
+                <h3>Total Expense</h3>
+                <p id="total-expense">$0.00</p>
+            </div>
+        </section>
+
+        <!-- Add Transaction -->
+        <section class="form-section">
+            <h3>Add Transaction</h3>
+
+            <form id="transaction-form">
+                <input type="text" id="description" placeholder="Description (optional)">
+                <input type="number" id="amount" placeholder="Amount" required>
+
+                <select id="currency"></select>
+
+                <div class="button-row">
+                    <button type="button" id="add-income" class="income-btn">
+                        Add Income
+                    </button>
+
+                    <button type="button" id="add-expense" class="expense-btn">
+                        Add Expense
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- History -->
+        <section class="list-section">
+            <h3>Transaction History</h3>
+
+            <button id="delete-history" class="delete-history-btn">Delete All History</button>
+
+            <ul id="transaction-list"></ul>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

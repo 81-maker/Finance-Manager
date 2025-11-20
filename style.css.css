@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #4a6cf7, #6a8dfd);
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Summary Cards */
+.summary-grid {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.summary-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.summary-card p {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.income-card h3 { color: #4caf50; }
+.expense-card h3 { color: #f44336; }
+
+/* Form Section */
+.form-section {
+    background: #fff;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+}
+
+.income-btn {
+    flex: 1;
+    padding: 12px;
+    background: #4caf50;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.expense-btn {
+    flex: 1;
+    padding: 12px;
+    background: #f44336;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.income-btn:hover { background: #3e8f42; }
+.expense-btn:hover { background: #d7322c; }
+
+/* Delete history button */
+.delete-history-btn {
+    background: #000;
+    color: #fff;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-history-btn:hover {
+    background: #333;
+}
+
+/* List Section */
+.list-section {
+    width: 90%;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+.list-section li {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    opacity: 0;
+    transform: translateY(10px);
+    animation: slideIn 0.3s forwards;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.income {
+    border-left: 6px solid #4caf50;
+}
+
+.expense {
+    border-left: 6px solid #f44336;
+}
